@@ -1,0 +1,19 @@
+[project]
+name = "d1546631-final-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "qmoyang", email = "d1546631@o365.fcu.edu.tw" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "paho-mqtt>=2.2.0",
+]
+
+[project.scripts]
+d1546631-final-project = "d1546631_final_project:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
