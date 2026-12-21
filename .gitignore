@@ -1,0 +1,16 @@
+﻿esp32/wifi_config.py
+esp32/secrets.py
+.env
+*.secret
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+logs/*.csv
+logs/*.json
